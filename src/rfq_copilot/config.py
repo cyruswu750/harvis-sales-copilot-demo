@@ -1,8 +1,7 @@
 """Runtime configuration.
 
 The private data directory lives outside the repository. Its location comes only from the
-``RFQ_PRIVATE_DATA_DIR`` environment variable. It is split into two subfolders (see
-``AGENTS.md``):
+``RFQ_PRIVATE_DATA_DIR`` environment variable. It is split into two subfolders:
 
 * ``test_reports/``: lab test reports. AI tools may read these, but they are never
   committed.
@@ -93,7 +92,7 @@ def get_sales_dir() -> Path:
     """Return ``RFQ_PRIVATE_DATA_DIR/sales`` (sales records and invoices; confidential).
 
     Code using this runs only on the user's machine, launched by the user, and must not
-    print, log or put into exception messages any raw sales value (see ``AGENTS.md``).
+    print, log or put into exception messages any raw sales value.
 
     Raises:
         ConfigError: as :func:`get_private_data_dir`, or if the subfolder is missing or

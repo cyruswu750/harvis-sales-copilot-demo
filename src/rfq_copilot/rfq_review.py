@@ -33,7 +33,7 @@ What is and is not claimed
   (:attr:`ReviewInputs.asks_composition`) is not answered as if a composition were required.
 * Price is never filled in. Lead time is stated only from a verified capability row.
 
-Data handling (see ``AGENTS.md``): from the sales workbook only aggregate counts are kept
+Data handling: from the sales workbook only aggregate counts are kept
 (:class:`SalesEvidence`). Messages never contain a cell value of a sales file or a private
 path. The customer-facing draft contains no sales count, no file name and no cell reference.
 """

@@ -26,7 +26,7 @@ Error messages never contain the caller's input. :class:`UnknownUnitError` and
 :class:`YarnCountParseError` (with its subclass :class:`AmbiguousYarnCountError`) keep the
 raw input on a ``raw_input`` attribute instead, so a caller can choose to show it. That is
 fine for RFQ text, which is not confidential. Callers handling sales records or invoices
-must not print, log or re-raise it in a message (see ``AGENTS.md``). ``raw_input`` is not
+must not print, log or re-raise it in a message. ``raw_input`` is not
 part of ``args``, so it does not appear in ``str()``, ``repr()`` or a default traceback.
 """
 
