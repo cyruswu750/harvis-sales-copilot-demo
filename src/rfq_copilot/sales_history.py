@@ -4,7 +4,7 @@ This module holds the reusable logic behind ``python -m rfq_copilot.sales_lookup
 later local UI): reading the needed columns of a sales workbook, classifying one invoice line
 against a query, and counting the results. It makes no model calls and writes nothing.
 
-Confidentiality (see ``AGENTS.md``): sales workbooks are confidential. Nothing here prints or
+Confidentiality: sales workbooks are confidential. Nothing here prints or
 logs. Exception messages never contain a cell value, a sheet name read from the file, or a
 path; parser exceptions are reduced to their type name and parser warnings are discarded.
 Only the seven columns in :data:`REQUIRED_HEADERS` are kept in memory, and

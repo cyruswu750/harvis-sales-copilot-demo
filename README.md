@@ -3,7 +3,7 @@
 Two tools for industrial materials sales at Harvis Advanced Materials LLC.
 
 - **RFQ Copilot** — Run a local demo that checks a buyer’s requirements against factory test reports and drafts a reply using synthetic data.
-- **Buyer Research Agent** — [Explore a sample run](docs/buyer-research.md) showing how the agent checks product-page evidence before recommending a prospect for follow-up.
+- **Buyer Research Agent** — [View the recorded walkthrough](docs/buyer-research.md) showing how the agent checks product-page evidence before recommending a prospect for follow-up.
 
 > The production system is private. This demo uses synthetic inquiries, test reports, and sales records.
 
@@ -66,6 +66,9 @@ Remove-Item Env:ANTHROPIC_API_KEY -ErrorAction SilentlyContinue
 ```
 
 ### Run Automated Walkthrough Tests
+
+The [offline color validation tests](tests/test_color_validation.py) pass prewritten proposals to `validate()` and check which color a reviewer sees. They run with the suite below and require no API key.
+
 ```bash
 # macOS / Linux
 .venv/bin/python -m pytest

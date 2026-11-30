@@ -5,7 +5,7 @@ later database import and local UI): reading one report, finding its specificati
 and returning the measurements of one specification with their source cells. It makes no
 model calls and writes nothing.
 
-Data handling (see ``AGENTS.md``): test reports live under
+Data handling: test reports live under
 ``rfq_copilot.config.get_test_reports_dir()`` and are never committed. This module never
 touches the ``sales`` directory. Error messages never contain the private path.
 

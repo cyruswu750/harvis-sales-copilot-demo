@@ -34,7 +34,7 @@ Optional extraction (:mod:`rfq_copilot.inquiry_extraction`):
   opened for the proposed specification and nothing is generated.
 * A failed extraction changes nothing: the fields, the confirmation and the result stay.
 
-Data handling (see ``AGENTS.md``): from the sales workbook the page shows counts only. It
+Data handling: from the sales workbook the page shows counts only. It
 does not log private data. Explicit saves go to the private SQLite review database.
 """
 
