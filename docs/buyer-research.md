@@ -6,10 +6,10 @@ Could a jacket manufacturer be a buyer for finished aramid sewing thread? This r
 | Step | Evidence and decision |
 | --- | --- |
 | Read the homepage | The company says it cuts and sews flame-resistant station jackets. The homepage leaves the thread material unknown. |
-| Follow the product link | The agent selects the product page to check how the seams are sewn. It verifies the sentence “All seams of the station jacket are sewn with meta-aramid sewing thread.” against the saved page. |
-| Decide whether to follow up | The agent stops with a `worth_contacting` judgment. The current supplier, purchasing intent, and annual volume remain unknown. |
+| Follow the product link | The agent chooses the product page as the most likely place to identify the thread. It verifies the sentence “All seams of the station jacket are sewn with meta-aramid sewing thread.” against the saved page. |
+| Decide whether to follow up | The agent stops with a `worth_contacting` judgment. The current supplier, purchasing intent, flexibility on thread brand, and annual thread volume remain unknown. |
 
-**Suggested follow-up:** Who supplies the sewing thread for this jacket today, and are you open to a second source?
+**Suggested follow-up:** Who supplies the meta-aramid sewing thread for the station jacket SJ-2 today, and are you open to a second source?
 
 The offline replay used the saved pages and decisions and made **zero network requests and zero model calls**. The figures below are from the original synthetic run.
 
